@@ -1,0 +1,8 @@
+# secrets and entry machinery — never commit
+makefun-keypair.json
+*.keypair.json
+credentials
+transcripts.tar.gz
+entry.txt
+__pycache__/
+*.pyc
